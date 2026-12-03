@@ -1,34 +1,712 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stickerpunk</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stickerpunk — Telegram Stickers From Any Photo</title>
+  <meta
+    name="description"
+    content="Turn any photo into a custom Telegram sticker pack in one tap. On-device AI cutout, crisp white outline, built-in studio, zero ads, zero weekly subscriptions, zero cloud."
+  />
+  <meta name="theme-color" content="#0B0B0D" />
+  <meta name="apple-itunes-app" content="app-id=1575128664" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://resashkin.github.io/stickerpunk-landing/" />
+  <meta property="og:title" content="Stickerpunk — Telegram Stickers From Any Photo" />
+  <meta
+    property="og:description"
+    content="Pick any photo, cut it out locally with Apple Vision AI, doodle & add text, and export straight to Telegram in one tap. Zero ads. No weekly subs. Zero cloud."
+  />
+  <meta property="og:image" content="https://resashkin.github.io/stickerpunk-landing/assets/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Stickerpunk — Telegram Stickers From Any Photo" />
+  <meta
+    name="twitter:description"
+    content="Turn any photo into a custom Telegram sticker pack in one tap. Zero ads, zero weekly subscriptions, 100% on-device."
+  />
+  <meta name="twitter:image" content="https://resashkin.github.io/stickerpunk-landing/assets/og-cover.png" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+  <!-- Brand Typography (matching App Store v3 screenshots; Latin + Cyrillic ready) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Space+Mono:wght@700&family=Unbounded:wght@700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./landing.css" />
 </head>
 <body>
-  <div class="container">
-    <header class="site-header">
-      <p class="app-name">Stickerpunk</p>
-      <p class="app-tagline">Turn your photos into Telegram stickers.</p>
-    </header>
+  <!-- ====================================================================
+       STICKY NAVBAR
+       ==================================================================== -->
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Stickerpunk Home">
+        <img class="brand-icon" src="./assets/icon-192.png" alt="Stickerpunk icon" width="34" height="34" />
+        <span>STICKERPUNK</span>
+      </a>
 
-    <main>
-      <p>
-        Stickerpunk is an iOS app that lets you create custom stickers from your
-        photos and send them directly to Telegram Messenger. All processing happens
-        on your device — your photos never leave your phone.
-      </p>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#no-ads" data-i18n="nav.noAds">No Ads</a>
+        <a href="#how-it-works" data-i18n="nav.howItWorks">How It Works</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
 
-      <ul class="legal-nav">
-        <li><a href="./terms/">Terms of Service</a></li>
-        <li><a href="./privacy/">Privacy Policy</a></li>
-      </ul>
-    </main>
+      <div class="nav-actions">
+        <div data-lang-switcher></div>
+        <a
+          id="nav-cta"
+          class="btn btn-nav"
+          href="https://apps.apple.com/app/id1575128664"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-appstore-link
+          data-i18n="nav.cta"
+        >Get App</a>
+      </div>
+    </div>
+  </header>
 
-    <footer>
-      <p>&copy; 2026 Aleksandr Martseniuk &middot; <a href="mailto:sashkn2@gmail.com">sashkn2@gmail.com</a></p>
-    </footer>
+  <main id="top">
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section id="hero-section" class="hero bg-dots-dark">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#2AABEE" aria-hidden="true">
+              <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+            </svg>
+            <span data-i18n="hero.eyebrow">Made for Telegram · 100% On-Device</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.titleLine1">TELEGRAM</span><br />
+            <span class="hl-tape hl-tape--blue" data-i18n="hero.titleHighlight">STICKERS</span><br />
+            <span data-i18n="hero.titleLine3">FROM ANY PHOTO.</span>
+          </h1>
+
+          <p class="hero-sub" data-i18n-html="hero.subtitle">
+            Pick any photo, let on-device AI cut it out with a crisp white outline, doodle or add captions, and send the whole pack straight to Telegram in one tap. No <code>@Stickers</code> bot headaches.
+          </p>
+
+          <!-- DESKTOP STORE DOCK: Scannable App Store QR + Android Coming Soon -->
+          <div class="store-dock-desktop" id="download">
+            <div class="qr-card">
+              <a
+                class="qr-frame"
+                href="https://apps.apple.com/app/id1575128664"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-appstore-link
+                aria-label="Download Stickerpunk on the App Store"
+              >
+                <img src="./assets/qr-appstore.svg" alt="App Store QR code for Stickerpunk" width="122" height="122" />
+              </a>
+              <div class="qr-info">
+                <span class="qr-badge" data-i18n="hero.qrTag">Scan with iPhone</span>
+                <div class="qr-title" data-i18n="hero.qrTitle">App Store · Free</div>
+                <div class="qr-desc" data-i18n="hero.qrDesc">Point your camera to install on iPhone or iPad.</div>
+                <a
+                  class="qr-link"
+                  href="https://apps.apple.com/app/id1575128664"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-appstore-link
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.1.14-1.15 1.85-.01.02.97.08 1.97-.22z"/>
+                  </svg>
+                  <span data-i18n="hero.qrFallback">Or open App Store →</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="android-card" aria-label="Android version coming soon">
+              <div class="android-card-top">
+                <span class="android-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+                  </svg>
+                </span>
+                <span class="android-pill" data-i18n="hero.androidTag">Coming Soon</span>
+              </div>
+              <div class="android-title" data-i18n="hero.androidTitle">Google Play</div>
+              <div class="android-desc" data-i18n="hero.androidDesc">Android version is on the roadmap. iOS is live today.</div>
+            </div>
+          </div>
+
+          <!-- MOBILE STORE DOCK: Direct App Store CTA + Android Coming Soon -->
+          <div class="store-dock-mobile">
+            <a
+              class="btn btn-primary-mobile"
+              href="https://apps.apple.com/app/id1575128664"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-appstore-link
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.1.14-1.15 1.85-.01.02.97.08 1.97-.22z"/>
+              </svg>
+              <span data-i18n="hero.mobileCta">Download Free on App Store</span>
+            </a>
+            <div class="mobile-store-meta">
+              <span data-i18n="hero.mobileMeta">iOS 17.6+ · iPhone &amp; iPad · Zero Ads</span>
+              <span class="mobile-android-pill">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+                </svg>
+                <span data-i18n="hero.mobileAndroid">Android · Coming Soon</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Interactive Telegram Chat iPhone -->
+        <div class="hero-stage">
+          <div class="phone-device">
+            <div class="float-tg-sticker" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+              </svg>
+            </div>
+            <div class="float-burst" data-i18n="hero.burst">1 TAP!</div>
+            <img class="float-madewith" src="./assets/made-with.webp" alt="Made with Stickerpunk sticker" width="96" height="96" />
+
+            <div class="phone-screen">
+              <div class="phone-status" aria-hidden="true">
+                <span>9:41</span>
+                <div class="phone-island"></div>
+                <span>5G 100%</span>
+              </div>
+
+              <div class="tg-header">
+                <div class="tg-chat-meta">
+                  <div class="tg-avatar">F</div>
+                  <div>
+                    <div class="tg-chat-name" data-i18n="hero.chatName">Friends 🔥</div>
+                    <div class="tg-chat-members" data-i18n="hero.chatMembers">6 members</div>
+                  </div>
+                </div>
+                <div class="tg-plane-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="tg-messages" id="tg-messages">
+                <div class="tg-bubble">
+                  <div class="tg-sender" data-i18n="hero.chatSender">Alex</div>
+                  <div data-i18n="hero.chatMsg">Drop the stickers from yesterday 😄</div>
+                </div>
+
+                <div class="tg-sticker-row tg-sticker-row--out">
+                  <div class="tg-sticker-wrap">
+                    <img class="tg-sticker-img" src="./assets/snow-guy.webp" alt="Custom snow cutout Telegram sticker" width="108" height="122" />
+                    <span class="tg-reaction">🔥 4</span>
+                  </div>
+                </div>
+
+                <div class="tg-sticker-row tg-sticker-row--in">
+                  <div class="tg-sticker-wrap">
+                    <img class="tg-sticker-img tg-sticker-img--sm" src="./assets/friend-wink.webp" alt="Friend reaction sticker" width="82" height="82" />
+                    <span class="tg-reaction">❤️ 5</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tg-tray">
+                <div class="tg-tray-head">
+                  <span class="tg-tray-title" data-i18n="hero.packTitle">My friends · 24</span>
+                  <span class="tg-tray-tag">Stickerpunk</span>
+                </div>
+                <div class="tg-tray-grid">
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-happy.webp" data-drop-alt="Happy friend sticker" aria-label="Send happy sticker">
+                    <img src="./assets/friend-happy.webp" alt="" width="44" height="44" />
+                  </button>
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-bandana.webp" data-drop-alt="Bandana friend sticker" aria-label="Send bandana sticker">
+                    <img src="./assets/friend-bandana.webp" alt="" width="44" height="44" />
+                  </button>
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-girl.webp" data-drop-alt="Smiling friend sticker" aria-label="Send friend sticker">
+                    <img src="./assets/friend-girl.webp" alt="" width="44" height="44" />
+                  </button>
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-laugh.webp" data-drop-alt="Laughing friend sticker" aria-label="Send laughing sticker">
+                    <img src="./assets/friend-laugh.webp" alt="" width="44" height="44" />
+                  </button>
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-smile.webp" data-drop-alt="Warm smile sticker" aria-label="Send smile sticker">
+                    <img src="./assets/friend-smile.webp" alt="" width="44" height="44" />
+                  </button>
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/snow-guy.webp" data-drop-alt="Snow cutout sticker" aria-label="Send snow cutout sticker">
+                    <img src="./assets/snow-guy.webp" alt="" width="44" height="44" />
+                  </button>
+                </div>
+                <div class="tg-tray-hint" data-i18n="hero.chatHint">Tap any sticker below to drop it in chat</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PUNK CAUTION TAPE MARQUEE
+         ==================================================================== -->
+    <div class="punk-tape" aria-hidden="true">
+      <div class="punk-tape-track">
+        <span data-i18n="marquee">★ ZERO ADS ★ NO WEEKLY SUBS ★ 1-TAP TELEGRAM EXPORT ★ ON-DEVICE APPLE VISION AI ★ UP TO 120 STICKERS PER PACK ★ ZERO CLOUD ★ PURE PUNK PRIVACY </span>
+        <span data-i18n="marquee">★ ZERO ADS ★ NO WEEKLY SUBS ★ 1-TAP TELEGRAM EXPORT ★ ON-DEVICE APPLE VISION AI ★ UP TO 120 STICKERS PER PACK ★ ZERO CLOUD ★ PURE PUNK PRIVACY </span>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         MANIFESTO: NO ADS. NO WEEKLY SUBS. (ELECTRIC YELLOW BLOCK)
+         ==================================================================== -->
+    <section id="no-ads" class="section bg-yellow">
+      <div class="wrap manifesto-grid">
+        <div>
+          <span class="eyebrow eyebrow--dark" data-i18n="manifesto.eyebrow">Built by an indie dev, not an ad farm</span>
+          <h2 class="section-title">
+            <span data-i18n="manifesto.titleLine1">NO ADS.</span><br />
+            <span class="hl-tape hl-tape--black" data-i18n="manifesto.titleHighlight">NO WEEKLY</span><br />
+            <span data-i18n="manifesto.titleLine3">SUBS.</span>
+          </h2>
+          <p class="section-sub" data-i18n="manifesto.subtitle">
+            Tired of sticker apps spamming full-screen ads and sneaky weekly renewals? Stickerpunk keeps the screen clean and lets you just make stickers.
+          </p>
+
+          <div class="manifesto-pills">
+            <span class="punk-pill punk-pill--white punk-pill--rot-l">🚫 <span data-i18n="manifesto.pillNoAds">ZERO ADS</span></span>
+            <span class="punk-pill punk-pill--black punk-pill--rot-r">✕ <span data-i18n="manifesto.pillNoWeekly">NO WEEKLY TRAPS</span></span>
+            <span class="punk-pill punk-pill--white punk-pill--rot-r">✓ <span data-i18n="manifesto.pillClean">CLEAN UI</span></span>
+            <span class="punk-pill punk-pill--black punk-pill--rot-l">⚡ <span data-i18n="manifesto.pillFree">FREE TO START</span></span>
+          </div>
+        </div>
+
+        <div class="compare-stack">
+          <div class="compare-box compare-box--other">
+            <div class="compare-head" data-i18n="manifesto.compareOtherTitle">Typical Sticker Apps</div>
+            <ul class="compare-list">
+              <li><span class="compare-mark compare-mark--bad">✕</span><span data-i18n="manifesto.compareOther1">Sneaky weekly auto-renewing subscriptions</span></li>
+              <li><span class="compare-mark compare-mark--bad">✕</span><span data-i18n="manifesto.compareOther2">Full-screen ad pop-ups between every tap</span></li>
+              <li><span class="compare-mark compare-mark--bad">✕</span><span data-i18n="manifesto.compareOther3">Upload your private photos to cloud servers</span></li>
+              <li><span class="compare-mark compare-mark--bad">✕</span><span data-i18n="manifesto.compareOther4">Clunky copy-paste steps with @Stickers bot</span></li>
+            </ul>
+          </div>
+
+          <div class="compare-box compare-box--punk">
+            <div class="compare-head">🤘 <span data-i18n="manifesto.comparePunkTitle">Stickerpunk</span></div>
+            <ul class="compare-list">
+              <li><span class="compare-mark compare-mark--good">✓</span><span data-i18n="manifesto.comparePunk1">Free to start — fair optional upgrades when you want unlimited exports</span></li>
+              <li><span class="compare-mark compare-mark--good">✓</span><span data-i18n="manifesto.comparePunk2">Zero ads, zero pop-up banners, zero clutter</span></li>
+              <li><span class="compare-mark compare-mark--good">✓</span><span data-i18n="manifesto.comparePunk3">100% on-device Apple Vision AI — photos never leave your phone</span></li>
+              <li><span class="compare-mark compare-mark--good">✓</span><span data-i18n="manifesto.comparePunk4">Direct 1-tap export to Telegram (up to 120 stickers per pack)</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3-STEP WORKFLOW (GRAPH-PAPER CREAM + REAL APP SCREENS)
+         ==================================================================== -->
+    <section id="how-it-works" class="section bg-paper">
+      <div class="wrap">
+        <div class="section-head-row">
+          <div>
+            <span class="eyebrow eyebrow--dark" data-i18n="workflow.eyebrow">15 seconds flat</span>
+            <h2 class="section-title" data-i18n="workflow.title">CUT. DRAW. MAKE IT LOUD.</h2>
+          </div>
+          <span class="paper-tag" data-i18n="workflow.badge">3-STEP STUDIO</span>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1 -->
+          <article class="step-card">
+            <span class="step-num" data-i18n="workflow.step1Num">01 · AUTO CUTOUT</span>
+            <h3 class="step-title" data-i18n="workflow.step1Title">Any Photo. Instant Sticker.</h3>
+            <p class="step-desc" data-i18n="workflow.step1Desc">
+              Pick a photo from your camera roll. On-device Apple Vision removes the background automatically and wraps your subject in a crisp white sticker outline.
+            </p>
+            <div class="shot-stage">
+              <div class="mini-phone">
+                <div class="mini-phone-screen">
+                  <div class="mini-phone-mask" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
+                  <img src="./assets/screen-cutout.webp" alt="Stickerpunk auto cutout and white outline editor" loading="lazy" width="360" height="780" />
+                </div>
+              </div>
+              <span class="shot-sticker-badge" data-i18n="workflow.step1Badge">WHITE OUTLINE</span>
+            </div>
+          </article>
+
+          <!-- Step 2 -->
+          <article class="step-card">
+            <span class="step-num" data-i18n="workflow.step2Num">02 · BUILT-IN STUDIO</span>
+            <h3 class="step-title" data-i18n="workflow.step2Title">Doodle, Caption &amp; Style.</h3>
+            <p class="step-desc" data-i18n="workflow.step2Desc">
+              Draw freehand with 10 bold colors and adjustable brush size, drop custom text overlays, pinch to zoom, and undo anytime — all inside one clean editor.
+            </p>
+            <div class="shot-stage">
+              <div class="mini-phone">
+                <div class="mini-phone-screen">
+                  <div class="mini-phone-mask" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
+                  <img src="./assets/screen-studio.webp" alt="Stickerpunk built-in drawing, text and emoji studio" loading="lazy" width="360" height="780" />
+                </div>
+              </div>
+              <span class="shot-sticker-badge" data-i18n="workflow.step2Badge">NO EXTRA APPS</span>
+            </div>
+          </article>
+
+          <!-- Step 3 -->
+          <article class="step-card">
+            <span class="step-num" data-i18n="workflow.step3Num">03 · 1-TAP TELEGRAM</span>
+            <h3 class="step-title" data-i18n="workflow.step3Title">Your Friends. One Pack.</h3>
+            <p class="step-desc" data-i18n="workflow.step3Desc">
+              Collect up to 120 stickers in a pack and export straight into Telegram with a single tap. Ready to react in every group chat immediately.
+            </p>
+            <div class="shot-stage">
+              <div class="mini-phone">
+                <div class="mini-phone-screen">
+                  <div class="mini-phone-mask mini-phone-mask--black" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
+                  <img src="./assets/screen-pack.webp" alt="Stickerpunk friends pack with 1-tap Telegram export" loading="lazy" width="360" height="780" />
+                </div>
+              </div>
+              <span class="shot-sticker-badge" data-i18n="workflow.step3Badge">UP TO 120 STICKERS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SUPERPOWERS BENTO + ZERO CLOUD PRIVACY (OBSIDIAN DARK)
+         ==================================================================== -->
+    <section id="features" class="section bg-dots-dark">
+      <div class="wrap">
+        <span class="eyebrow" data-i18n="superpowers.eyebrow">Every detail built for daily chats</span>
+        <h2 class="section-title" data-i18n="superpowers.title">MORE THAN JUST A CUTOUT TOOL.</h2>
+
+        <div class="bento-grid">
+          <!-- Interactive Smart Emoji Match -->
+          <article class="bento-card bento-card--span-7">
+            <div>
+              <span class="bento-tag bento-tag--blue" data-i18n="superpowers.emojiTag">SMART EMOJI MATCH</span>
+              <h3 class="bento-title" data-i18n="superpowers.emojiTitle">Tag an emoji. Telegram suggests the sticker as you type.</h3>
+              <p class="bento-desc" data-i18n="superpowers.emojiDesc">
+                Assign an emoji to every sticker in your pack so your friends' faces pop up automatically right above your Telegram keyboard.
+              </p>
+            </div>
+
+            <div class="emoji-demo">
+              <div class="emoji-demo-top">
+                <span class="emoji-demo-label" data-i18n="superpowers.emojiDockLabel">TELEGRAM EMOJI SUGGEST</span>
+                <span style="font-size:0.74rem;color:rgba(255,255,255,0.52)" data-i18n="superpowers.emojiHint">Tap an emoji to preview the instant match:</span>
+              </div>
+              <div class="emoji-keys" role="group" aria-label="Emoji picker preview">
+                <button type="button" class="emoji-key is-active" data-emoji-pick="laugh" aria-label="Laughing emoji">😂</button>
+                <button type="button" class="emoji-key" data-emoji-pick="cool" aria-label="Cool emoji">😎</button>
+                <button type="button" class="emoji-key" data-emoji-pick="love" aria-label="Heart eyes emoji">🥰</button>
+                <button type="button" class="emoji-key" data-emoji-pick="fire" aria-label="Fire emoji">🔥</button>
+                <button type="button" class="emoji-key" data-emoji-pick="wink" aria-label="Wink emoji">😉</button>
+                <button type="button" class="emoji-key" data-emoji-pick="party" aria-label="Party emoji">🥳</button>
+              </div>
+              <div class="emoji-results">
+                <div class="emoji-tile is-matched" data-emoji-tile="laugh">
+                  <img src="./assets/friend-laugh.webp" alt="Laughing sticker" loading="lazy" width="54" height="54" />
+                  <span>😂</span>
+                </div>
+                <div class="emoji-tile" data-emoji-tile="cool">
+                  <img src="./assets/friend-bandana.webp" alt="Cool sticker" loading="lazy" width="54" height="54" />
+                  <span>😎</span>
+                </div>
+                <div class="emoji-tile" data-emoji-tile="love">
+                  <img src="./assets/friend-girl.webp" alt="Heart eyes sticker" loading="lazy" width="54" height="54" />
+                  <span>🥰</span>
+                </div>
+                <div class="emoji-tile" data-emoji-tile="fire">
+                  <img src="./assets/snow-guy.webp" alt="Fire sticker" loading="lazy" width="54" height="54" />
+                  <span>🔥</span>
+                </div>
+                <div class="emoji-tile" data-emoji-tile="wink">
+                  <img src="./assets/friend-wink.webp" alt="Wink sticker" loading="lazy" width="54" height="54" />
+                  <span>😉</span>
+                </div>
+                <div class="emoji-tile" data-emoji-tile="party">
+                  <img src="./assets/friend-happy.webp" alt="Party sticker" loading="lazy" width="54" height="54" />
+                  <span>🥳</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sort Unlimited Packs (iPhone & iPad) -->
+          <article class="bento-card bento-card--span-5">
+            <div>
+              <span class="bento-tag" data-i18n="superpowers.packsTag">UNLIMITED PACKS</span>
+              <h3 class="bento-title" data-i18n="superpowers.packsTitle">Sort packs. Drop them anywhere.</h3>
+              <p class="bento-desc" data-i18n="superpowers.packsDesc">
+                Keep every meme, pet, work reaction, and inside joke neatly organized across unlimited packs on both iPhone and iPad.
+              </p>
+              <div class="share-chips">
+                <span class="share-chip" data-i18n="superpowers.packsBadge">IPHONE &amp; IPAD</span>
+                <span class="share-chip" data-i18n="superpowers.shareTag">SHARE ANYWHERE</span>
+                <span class="share-chip">iOS SHARE SHEET</span>
+              </div>
+            </div>
+
+            <div class="packs-shot-wrap">
+              <div class="mini-phone">
+                <div class="mini-phone-screen">
+                  <div class="mini-phone-mask mini-phone-mask--black" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
+                  <img src="./assets/screen-packs-list.webp" alt="Stickerpunk organized sticker packs list" loading="lazy" width="360" height="780" />
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Zero Cloud Privacy Hero Card -->
+          <article id="privacy" class="bento-card bento-card--span-12">
+            <div class="privacy-bento-inner">
+              <div>
+                <span class="bento-tag bento-tag--green" data-i18n="superpowers.privacyTag">ZERO CLOUD · PURE PUNK</span>
+                <h3 class="bento-title" style="font-size:clamp(1.4rem,2.6vw,2.1rem)" data-i18n="superpowers.privacyTitle">
+                  Your photos never leave your iPhone.
+                </h3>
+                <p class="bento-desc" data-i18n="superpowers.privacyDesc">
+                  Background removal, outline rendering, and pack storage run 100% locally on your device. No account, no sign-up, no photo uploads to any cloud server.
+                </p>
+                <div class="privacy-pills">
+                  <span class="privacy-pill privacy-pill--yellow">🔒 <span data-i18n="superpowers.privacyPill1">PRIVATE · ON-DEVICE</span></span>
+                  <span class="privacy-pill">⚡ <span data-i18n="superpowers.privacyPill2">NO SIGN-UP</span></span>
+                  <span class="privacy-pill">☁️✕ <span data-i18n="superpowers.privacyPill3">ZERO CLOUD</span></span>
+                  <span class="privacy-pill">✨ <span data-i18n="superpowers.privacyPill4">APPLE VISION AI</span></span>
+                </div>
+              </div>
+
+              <div class="privacy-visual">
+                <div class="mini-phone">
+                  <div class="mini-phone-screen">
+                    <div class="mini-phone-mask mini-phone-mask--black" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
+                    <img src="./assets/screen-home.webp" alt="Stickerpunk clean home screen" loading="lazy" width="360" height="780" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FAQ (GRAPH-PAPER CREAM)
+         ==================================================================== -->
+    <section id="faq" class="section bg-paper">
+      <div class="wrap faq-wrap">
+        <span class="eyebrow eyebrow--dark" data-i18n="faq.eyebrow">Quick answers</span>
+        <h2 class="section-title" data-i18n="faq.title">STILL WONDERING?</h2>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span data-i18n="faq.q1">Do I have to mess with Telegram's @Stickers bot?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer" data-i18n="faq.a1">
+              Nope. Tap the Telegram icon inside any pack and Stickerpunk hands the entire pack straight to Telegram in one tap.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq.q2">Do my photos get uploaded to your servers?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer" data-i18n="faq.a2">
+              Never. Everything — AI background removal, outlines, drawing, text, and pack storage — happens 100% on your iPhone or iPad. Your photos never leave your device.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq.q3">Is Stickerpunk free? Are there ads or weekly subscriptions?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer" data-i18n="faq.a3">
+              You can download Stickerpunk, create stickers, and export to Telegram for free — with zero ads and zero weekly subscription traps. Optional upgrades are available if you want unlimited exports without the "Made with Stickerpunk" pack sticker.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq.q4">How many stickers can I put in one pack?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer" data-i18n="faq.a4">
+              Up to 120 stickers per pack — Telegram's full static sticker pack limit — and you can organize as many packs as you want.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq.q5">Is there an Android version?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer" data-i18n="faq.a5">
+              Android is coming soon! Right now Stickerpunk is available on iPhone and iPad running iOS 17.6 or later.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FINAL CTA BANNER (PUNK YELLOW + DESKTOP QR / MOBILE CTA)
+         ==================================================================== -->
+    <section class="final-cta bg-yellow">
+      <div class="wrap final-cta-grid">
+        <div>
+          <span class="eyebrow eyebrow--dark" data-i18n="finalCta.eyebrow">Peel &amp; stick · Telegram ready</span>
+          <h2 class="section-title">
+            <span data-i18n="finalCta.titleLine1">TURN YOUR</span><br />
+            <span class="hl-tape hl-tape--black" data-i18n="finalCta.titleHighlight">FRIENDS</span><br />
+            <span data-i18n="finalCta.titleLine3">INTO STICKERS.</span>
+          </h2>
+          <p class="section-sub" data-i18n="finalCta.subtitle">
+            Zero ads. Zero cloud. Just pick a photo and drop your custom pack straight into Telegram.
+          </p>
+
+          <!-- Mobile Final CTA -->
+          <div class="store-dock-mobile">
+            <a
+              class="btn btn-primary-mobile btn-primary-mobile--dark"
+              href="https://apps.apple.com/app/id1575128664"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-appstore-link
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.1.14-1.15 1.85-.01.02.97.08 1.97-.22z"/>
+              </svg>
+              <span data-i18n="hero.mobileCta">Download Free on App Store</span>
+            </a>
+            <div class="mobile-store-meta" style="color:rgba(11,11,13,0.72)">
+              <span class="mobile-android-pill mobile-android-pill--on-yellow">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+                </svg>
+                <span data-i18n="hero.mobileAndroid">Android · Coming Soon</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desktop Final QR + Android Coming Soon -->
+        <div class="final-cta-right">
+          <div class="qr-card qr-card--on-yellow">
+            <a
+              class="qr-frame"
+              href="https://apps.apple.com/app/id1575128664"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-appstore-link
+              aria-label="Download Stickerpunk on the App Store"
+            >
+              <img src="./assets/qr-appstore.svg" alt="App Store QR code for Stickerpunk" loading="lazy" width="122" height="122" />
+            </a>
+            <div class="qr-info">
+              <span class="qr-badge" data-i18n="hero.qrTag">Scan with iPhone</span>
+              <div class="qr-title" data-i18n="hero.qrTitle">App Store · Free</div>
+              <div class="qr-desc" data-i18n="hero.qrDesc">Point your camera to install on iPhone or iPad.</div>
+              <a
+                class="qr-link"
+                href="https://apps.apple.com/app/id1575128664"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-appstore-link
+                data-i18n="hero.qrFallback"
+              >Or open App Store →</a>
+            </div>
+          </div>
+
+          <div class="android-card android-card--on-yellow">
+            <div class="android-card-top">
+              <span class="android-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+                </svg>
+              </span>
+              <span class="android-pill" data-i18n="hero.androidTag">Coming Soon</span>
+            </div>
+            <div class="android-title" data-i18n="hero.androidTitle">Google Play</div>
+            <div class="android-desc" data-i18n="hero.androidDesc">Android version is on the roadmap. iOS is live today.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div>
+          <a class="brand" href="#top">
+            <img class="brand-icon" src="./assets/icon-192.png" alt="Stickerpunk icon" width="30" height="30" />
+            <span>STICKERPUNK</span>
+          </a>
+          <p style="margin:8px 0 0;font-size:0.84rem" data-i18n="footer.tagline">Turn your photos into Telegram stickers.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="https://apps.apple.com/app/id1575128664" target="_blank" rel="noopener noreferrer" data-appstore-link data-i18n="footer.appStore">App Store</a>
+          <a href="./privacy/" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="./terms/" data-i18n="footer.terms">Terms of Service</a>
+          <a href="mailto:sashkn2@gmail.com" data-i18n="footer.contact">Contact</a>
+          <div data-lang-switcher></div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 Aleksandr Martseniuk</span>
+        <a href="mailto:sashkn2@gmail.com">sashkn2@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom CTA -->
+  <div id="sticky-mobile-cta" class="sticky-mobile-cta" aria-label="Quick download bar">
+    <div class="sticky-left">
+      <img src="./assets/icon-192.png" alt="" width="36" height="36" />
+      <div>
+        <div class="sticky-name">Stickerpunk</div>
+        <div class="sticky-sub" data-i18n="sticky.sub">Free · Zero Ads</div>
+      </div>
+    </div>
+    <a
+      class="sticky-btn"
+      href="https://apps.apple.com/app/id1575128664"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-appstore-link
+      data-i18n="sticky.cta"
+    >Get App</a>
   </div>
+
+  <!-- i18n Dictionaries & Runtime -->
+  <script src="./i18n/en.js"></script>
+  <script src="./i18n/i18n.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>
