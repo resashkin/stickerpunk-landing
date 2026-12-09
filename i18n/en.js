@@ -8,7 +8,7 @@ window.STICKERPUNK_I18N.en = {
     dir: "ltr",
     title: "Stickerpunk — Telegram Stickers From Any Photo",
     description:
-      "Turn any photo into a custom Telegram sticker pack in one tap. On-device AI cutout, crisp white outline, built-in studio, zero ads, zero weekly subscriptions, zero cloud."
+      "Turn any photo into a custom Telegram sticker pack in one tap. On-device AI cutout, crisp white outline, built-in studio, zero ads, zero cloud."
   },
 
   nav: {
@@ -47,26 +47,26 @@ window.STICKERPUNK_I18N.en = {
   },
 
   marquee:
-    "★ ZERO ADS ★ NO WEEKLY SUBS ★ 1-TAP TELEGRAM EXPORT ★ ON-DEVICE APPLE VISION AI ★ UP TO 120 STICKERS PER PACK ★ ZERO CLOUD ★ PURE PUNK PRIVACY ",
+    "★ ZERO ADS ★ ZERO SIGN-UP ★ 1-TAP TELEGRAM EXPORT ★ ON-DEVICE APPLE VISION AI ★ UP TO 120 STICKERS PER PACK ★ ZERO CLOUD ★ PURE PUNK PRIVACY ",
 
   manifesto: {
     eyebrow: "Built by an indie dev, not an ad farm",
     titleLine1: "NO ADS.",
-    titleHighlight: "NO WEEKLY",
-    titleLine3: "SUBS.",
+    titleHighlight: "NO CLOUD.",
+    titleLine3: "NO SIGN-UP.",
     subtitle:
-      "Tired of sticker apps spamming full-screen ads and sneaky weekly renewals? Stickerpunk keeps the screen clean and lets you just make stickers.",
+      "Tired of sticker apps spamming full-screen ads, mandatory accounts, and cloud uploads? Stickerpunk keeps the screen clean and lets you just make stickers.",
     pillNoAds: "ZERO ADS",
-    pillNoWeekly: "NO WEEKLY TRAPS",
+    pillNoSignup: "NO SIGN-UP",
     pillClean: "CLEAN UI",
-    pillFree: "FREE TO START",
+    pillOnDevice: "100% ON-DEVICE",
     compareOtherTitle: "Typical Sticker Apps",
-    compareOther1: "Sneaky weekly auto-renewing subscriptions",
+    compareOther1: "Forced sign-up walls and accounts before you start",
     compareOther2: "Full-screen ad pop-ups between every tap",
     compareOther3: "Upload your private photos to cloud servers",
     compareOther4: "Clunky copy-paste steps with @Stickers bot",
     comparePunkTitle: "Stickerpunk",
-    comparePunk1: "Free to start — fair optional upgrades when you want unlimited exports",
+    comparePunk1: "Open and create right away — no account or sign-up required",
     comparePunk2: "Zero ads, zero pop-up banners, zero clutter",
     comparePunk3: "100% on-device Apple Vision AI — photos never leave your phone",
     comparePunk4: "Direct 1-tap export to Telegram (up to 120 stickers per pack)"
@@ -128,8 +128,8 @@ window.STICKERPUNK_I18N.en = {
     a1: "Nope. Tap the Telegram icon inside any pack and Stickerpunk hands the entire pack straight to Telegram in one tap.",
     q2: "Do my photos get uploaded to your servers?",
     a2: "Never. Everything — AI background removal, outlines, drawing, text, and pack storage — happens 100% on your iPhone or iPad. Your photos never leave your device.",
-    q3: "Is Stickerpunk free? Are there ads or weekly subscriptions?",
-    a3: "You can download Stickerpunk, create stickers, and export to Telegram for free — with zero ads and zero weekly subscription traps. Optional upgrades are available if you want unlimited exports without the \"Made with Stickerpunk\" pack sticker.",
+    q3: "Are there any ads? How does PRO work?",
+    a3: "Stickerpunk has zero ads — ever. You can download the app, cut out photos, draw, add text, and organize sticker packs right away. Stickerpunk PRO unlocks unlimited Telegram exports without the \"Made with Stickerpunk\" pack sticker, and you can cancel anytime in your App Store settings.",
     q4: "How many stickers can I put in one pack?",
     a4: "Up to 120 stickers per pack — Telegram's full static sticker pack limit — and you can organize as many packs as you want.",
     q5: "Is there an Android version?",
