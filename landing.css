@@ -3,6 +3,39 @@
    Separate from legal style.css so /privacy/ and /terms/ remain untouched.
    ========================================================================== */
 
+@font-face {
+  font-family: "Unbounded";
+  src: url("/assets/fonts/unbounded-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Unbounded";
+  src: url("/assets/fonts/unbounded-cyrillic-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Golos Text";
+  src: url("/assets/fonts/golos-text-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Golos Text";
+  src: url("/assets/fonts/golos-text-cyrillic-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Space Mono";
+  src: url("/assets/fonts/space-mono-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   --ink: #0b0b0d;
   --surface: #131317;
@@ -849,6 +882,7 @@ code {
 }
 
 .float-madewith {
+  height: auto;
   position: absolute;
   bottom: -14px;
   left: -34px;
@@ -1598,6 +1632,48 @@ section,
   color: var(--yellow);
 }
 
+.guide {
+  max-width: 730px;
+  margin: 0 auto;
+  padding: 36px 22px 64px;
+  font-size: 1.1rem;
+}
+
+.guide h1, .guide h2 {
+  font-family: var(--font-display);
+  line-height: 1.18;
+}
+
+.guide h1 {
+  font-size: clamp(1.7rem, 5vw, 3rem);
+}
+
+.guide h2 {
+  font-size: 1.3rem;
+  margin-top: 2em;
+}
+
+.guide a:not(.btn) {
+  color: var(--yellow);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.guide img {
+  margin: 24px auto;
+  height: auto;
+  border-radius: 18px;
+}
+
+.guide li {
+  margin-bottom: 12px;
+}
+
+.guides {
+  margin-top: 24px;
+  font-size: 0.9rem;
+}
+
 .footer-bottom {
   margin-top: 24px;
   padding-top: 20px;
@@ -1703,6 +1779,21 @@ section,
 
   .final-cta-right {
     justify-content: flex-start;
+  }
+}
+
+@media (max-width: 1120px) {
+  :lang(ru) .nav-links {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .nav-inner, .nav-actions {
+    gap: 6px;
+  }
+  .nav-inner .brand-icon {
+    display: none;
   }
 }
 

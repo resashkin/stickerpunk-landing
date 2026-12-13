@@ -3,10 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stickerpunk — Telegram Stickers From Any Photo</title>
+  <title>Telegram Sticker Maker for iPhone &amp; iPad | Stickerpunk</title>
+  <link rel="canonical" href="https://stickerpunk.space/" />
+  <link rel="alternate" hreflang="en" href="https://stickerpunk.space/" />
+  <link rel="alternate" hreflang="ru" href="https://stickerpunk.space/ru/" />
+  <link rel="alternate" hreflang="x-default" href="https://stickerpunk.space/" />
   <meta
     name="description"
-    content="Turn any photo into a custom Telegram sticker pack in one tap. On-device AI cutout, crisp white outline, built-in studio, zero ads, zero cloud."
+    content="Make Telegram stickers from photos and videos on iPhone or iPad. Remove backgrounds on your device, add captions and export packs for free. No ads."
   />
   <meta name="theme-color" content="#0B0B0D" />
   <meta name="apple-itunes-app" content="app-id=1575128664" />
@@ -29,18 +33,25 @@
   <meta name="twitter:image" content="https://stickerpunk.space/assets/og-cover.png" />
 
   <!-- Icons -->
-  <link rel="icon" type="image/png" href="./assets/favicon.png" />
-  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
 
-  <!-- Brand Typography (matching App Store v3 screenshots; Latin + Cyrillic ready) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Space+Mono:wght@700&family=Unbounded:wght@700;800;900&display=swap"
-    rel="stylesheet"
-  />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://stickerpunk.space/#app",
+    "name": "Stickerpunk",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "iOS, iPadOS",
+    "downloadUrl": "https://apps.apple.com/app/id1575128664",
+    "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}
+  }
+  </script>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/unbounded-latin-wght-normal.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/golos-text-latin-wght-normal.woff2" crossorigin />
 
-  <link rel="stylesheet" href="./landing.css" />
+  <link rel="stylesheet" href="/landing.css" />
 </head>
 <body>
   <!-- ====================================================================
@@ -49,7 +60,7 @@
   <header class="site-nav">
     <div class="wrap nav-inner">
       <a class="brand" href="#top" aria-label="Stickerpunk Home">
-        <img class="brand-icon" src="./assets/icon-192.png" alt="Stickerpunk icon" width="34" height="34" />
+        <img class="brand-icon" src="/assets/icon.webp" alt="Stickerpunk icon" width="34" height="34" />
         <span>STICKERPUNK</span>
       </a>
 
@@ -62,7 +73,7 @@
       </nav>
 
       <div class="nav-actions">
-        <div data-lang-switcher></div>
+        <a class="lang-pill" href="/ru/" lang="ru" hreflang="ru" aria-label="Русский">RU</a>
         <a
           id="nav-cta"
           class="btn btn-nav"
@@ -111,7 +122,7 @@
                 data-appstore-link
                 aria-label="Download Stickerpunk on the App Store"
               >
-                <img src="./assets/qr-appstore.svg" alt="App Store QR code for Stickerpunk" width="122" height="122" />
+                <img src="/assets/qr-appstore.svg" alt="App Store QR code for Stickerpunk" width="122" height="122" />
               </a>
               <div class="qr-info">
                 <span class="qr-badge" data-i18n="hero.qrTag">Scan with iPhone</span>
@@ -181,7 +192,7 @@
               </svg>
             </div>
             <div class="float-burst" data-i18n="hero.burst">1 TAP!</div>
-            <img class="float-madewith" src="./assets/made-with.webp" alt="Made with Stickerpunk sticker" width="96" height="96" />
+            <img class="float-madewith" src="/assets/made-with.webp" alt="Made with Stickerpunk sticker" width="96" height="96" />
 
             <div class="phone-screen">
               <div class="phone-status" aria-hidden="true">
@@ -213,14 +224,14 @@
 
                 <div class="tg-sticker-row tg-sticker-row--out">
                   <div class="tg-sticker-wrap">
-                    <img class="tg-sticker-img" src="./assets/snow-guy.webp" alt="Custom snow cutout Telegram sticker" width="108" height="122" />
+                    <img class="tg-sticker-img" src="/assets/snow-guy.webp" alt="Custom snow cutout Telegram sticker" width="108" height="122" />
                     <span class="tg-reaction">🔥 4</span>
                   </div>
                 </div>
 
                 <div class="tg-sticker-row tg-sticker-row--in">
                   <div class="tg-sticker-wrap">
-                    <img class="tg-sticker-img tg-sticker-img--sm" src="./assets/friend-wink.webp" alt="Friend reaction sticker" width="82" height="82" />
+                    <img class="tg-sticker-img tg-sticker-img--sm" src="/assets/friend-wink.webp" alt="Friend reaction sticker" width="82" height="82" />
                     <span class="tg-reaction">❤️ 5</span>
                   </div>
                 </div>
@@ -232,23 +243,23 @@
                   <span class="tg-tray-tag">Stickerpunk</span>
                 </div>
                 <div class="tg-tray-grid">
-                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-happy.webp" data-drop-alt="Happy friend sticker" aria-label="Send happy sticker">
-                    <img src="./assets/friend-happy.webp" alt="" width="44" height="44" />
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="/assets/friend-happy.webp" data-drop-alt="Happy friend sticker" aria-label="Send happy sticker">
+                    <img src="/assets/friend-happy.webp" alt="" width="44" height="44" />
                   </button>
-                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-bandana.webp" data-drop-alt="Bandana friend sticker" aria-label="Send bandana sticker">
-                    <img src="./assets/friend-bandana.webp" alt="" width="44" height="44" />
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="/assets/friend-bandana.webp" data-drop-alt="Bandana friend sticker" aria-label="Send bandana sticker">
+                    <img src="/assets/friend-bandana.webp" alt="" width="44" height="44" />
                   </button>
-                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-girl.webp" data-drop-alt="Smiling friend sticker" aria-label="Send friend sticker">
-                    <img src="./assets/friend-girl.webp" alt="" width="44" height="44" />
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="/assets/friend-girl.webp" data-drop-alt="Smiling friend sticker" aria-label="Send friend sticker">
+                    <img src="/assets/friend-girl.webp" alt="" width="44" height="44" />
                   </button>
-                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-laugh.webp" data-drop-alt="Laughing friend sticker" aria-label="Send laughing sticker">
-                    <img src="./assets/friend-laugh.webp" alt="" width="44" height="44" />
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="/assets/friend-laugh.webp" data-drop-alt="Laughing friend sticker" aria-label="Send laughing sticker">
+                    <img src="/assets/friend-laugh.webp" alt="" width="44" height="44" />
                   </button>
-                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/friend-smile.webp" data-drop-alt="Warm smile sticker" aria-label="Send smile sticker">
-                    <img src="./assets/friend-smile.webp" alt="" width="44" height="44" />
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="/assets/friend-smile.webp" data-drop-alt="Warm smile sticker" aria-label="Send smile sticker">
+                    <img src="/assets/friend-smile.webp" alt="" width="44" height="44" />
                   </button>
-                  <button type="button" class="tg-tray-btn" data-drop-sticker="./assets/snow-guy.webp" data-drop-alt="Snow cutout sticker" aria-label="Send snow cutout sticker">
-                    <img src="./assets/snow-guy.webp" alt="" width="44" height="44" />
+                  <button type="button" class="tg-tray-btn" data-drop-sticker="/assets/snow-guy.webp" data-drop-alt="Snow cutout sticker" aria-label="Send snow cutout sticker">
+                    <img src="/assets/snow-guy.webp" alt="" width="44" height="44" />
                   </button>
                 </div>
                 <div class="tg-tray-hint" data-i18n="hero.chatHint">Tap any sticker below to drop it in chat</div>
@@ -342,7 +353,7 @@
               <div class="mini-phone">
                 <div class="mini-phone-screen">
                   <div class="mini-phone-mask" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
-                  <img src="./assets/screen-cutout.webp" alt="Stickerpunk auto cutout and white outline editor" loading="lazy" width="360" height="780" />
+                  <img src="/assets/screen-cutout.webp" alt="Stickerpunk auto cutout and white outline editor" loading="lazy" width="360" height="780" />
                 </div>
               </div>
               <span class="shot-sticker-badge" data-i18n="workflow.step1Badge">WHITE OUTLINE</span>
@@ -360,7 +371,7 @@
               <div class="mini-phone">
                 <div class="mini-phone-screen">
                   <div class="mini-phone-mask" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
-                  <img src="./assets/screen-studio.webp" alt="Stickerpunk built-in drawing, text and emoji studio" loading="lazy" width="360" height="780" />
+                  <img src="/assets/screen-studio.webp" alt="Stickerpunk built-in drawing, text and emoji studio" loading="lazy" width="360" height="780" />
                 </div>
               </div>
               <span class="shot-sticker-badge" data-i18n="workflow.step2Badge">NO EXTRA APPS</span>
@@ -378,7 +389,7 @@
               <div class="mini-phone">
                 <div class="mini-phone-screen">
                   <div class="mini-phone-mask mini-phone-mask--black" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
-                  <img src="./assets/screen-pack.webp" alt="Stickerpunk friends pack with 1-tap Telegram export" loading="lazy" width="360" height="780" />
+                  <img src="/assets/screen-pack.webp" alt="Stickerpunk friends pack with 1-tap Telegram export" loading="lazy" width="360" height="780" />
                 </div>
               </div>
               <span class="shot-sticker-badge" data-i18n="workflow.step3Badge">UP TO 120 STICKERS</span>
@@ -422,27 +433,27 @@
               </div>
               <div class="emoji-results">
                 <div class="emoji-tile is-matched" data-emoji-tile="laugh">
-                  <img src="./assets/friend-laugh.webp" alt="Laughing sticker" loading="lazy" width="54" height="54" />
+                  <img src="/assets/friend-laugh.webp" alt="Laughing sticker" loading="lazy" width="54" height="54" />
                   <span>😂</span>
                 </div>
                 <div class="emoji-tile" data-emoji-tile="cool">
-                  <img src="./assets/friend-bandana.webp" alt="Cool sticker" loading="lazy" width="54" height="54" />
+                  <img src="/assets/friend-bandana.webp" alt="Cool sticker" loading="lazy" width="54" height="54" />
                   <span>😎</span>
                 </div>
                 <div class="emoji-tile" data-emoji-tile="love">
-                  <img src="./assets/friend-girl.webp" alt="Heart eyes sticker" loading="lazy" width="54" height="54" />
+                  <img src="/assets/friend-girl.webp" alt="Heart eyes sticker" loading="lazy" width="54" height="54" />
                   <span>🥰</span>
                 </div>
                 <div class="emoji-tile" data-emoji-tile="fire">
-                  <img src="./assets/snow-guy.webp" alt="Fire sticker" loading="lazy" width="54" height="54" />
+                  <img src="/assets/snow-guy.webp" alt="Fire sticker" loading="lazy" width="54" height="54" />
                   <span>🔥</span>
                 </div>
                 <div class="emoji-tile" data-emoji-tile="wink">
-                  <img src="./assets/friend-wink.webp" alt="Wink sticker" loading="lazy" width="54" height="54" />
+                  <img src="/assets/friend-wink.webp" alt="Wink sticker" loading="lazy" width="54" height="54" />
                   <span>😉</span>
                 </div>
                 <div class="emoji-tile" data-emoji-tile="party">
-                  <img src="./assets/friend-happy.webp" alt="Party sticker" loading="lazy" width="54" height="54" />
+                  <img src="/assets/friend-happy.webp" alt="Party sticker" loading="lazy" width="54" height="54" />
                   <span>🥳</span>
                 </div>
               </div>
@@ -468,7 +479,7 @@
               <div class="mini-phone">
                 <div class="mini-phone-screen">
                   <div class="mini-phone-mask mini-phone-mask--black" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
-                  <img src="./assets/screen-packs-list.webp" alt="Stickerpunk organized sticker packs list" loading="lazy" width="360" height="780" />
+                  <img src="/assets/screen-packs-list.webp" alt="Stickerpunk organized sticker packs list" loading="lazy" width="360" height="780" />
                 </div>
               </div>
             </div>
@@ -497,7 +508,7 @@
                 <div class="mini-phone">
                   <div class="mini-phone-screen">
                     <div class="mini-phone-mask mini-phone-mask--black" aria-hidden="true"><span>9:41</span><div class="mini-phone-island"></div><span>100%</span></div>
-                    <img src="./assets/screen-home.webp" alt="Stickerpunk clean home screen" loading="lazy" width="360" height="780" />
+                    <img src="/assets/screen-home.webp" alt="Stickerpunk clean home screen" loading="lazy" width="360" height="780" />
                   </div>
                 </div>
               </div>
@@ -542,7 +553,7 @@
               <span class="faq-plus" aria-hidden="true">+</span>
             </summary>
             <div class="faq-answer" data-i18n="faq.a3">
-              Stickerpunk has zero ads — ever. You can download the app, cut out photos, draw, add text, and organize sticker packs right away. Stickerpunk PRO unlocks unlimited Telegram exports without the "Made with Stickerpunk" pack sticker, and you can cancel anytime in your App Store settings.
+              No ads. You can export photo and video packs for free. PRO lets you remove the “Made with Stickerpunk” sticker and make video stickers up to 6 seconds long instead of 3.
             </div>
           </details>
 
@@ -621,7 +632,7 @@
               data-appstore-link
               aria-label="Download Stickerpunk on the App Store"
             >
-              <img src="./assets/qr-appstore.svg" alt="App Store QR code for Stickerpunk" loading="lazy" width="122" height="122" />
+              <img src="/assets/qr-appstore.svg" alt="App Store QR code for Stickerpunk" loading="lazy" width="122" height="122" />
             </a>
             <div class="qr-info">
               <span class="qr-badge" data-i18n="hero.qrTag">Scan with iPhone</span>
@@ -663,7 +674,7 @@
       <div class="footer-inner">
         <div>
           <a class="brand" href="#top">
-            <img class="brand-icon" src="./assets/icon-192.png" alt="Stickerpunk icon" width="30" height="30" />
+            <img class="brand-icon" src="/assets/icon.webp" alt="Stickerpunk icon" width="30" height="30" />
             <span>STICKERPUNK</span>
           </a>
           <p style="margin:8px 0 0;font-size:0.84rem" data-i18n="footer.tagline">Turn your photos into Telegram stickers.</p>
@@ -671,13 +682,18 @@
 
         <nav class="footer-links" aria-label="Footer links">
           <a href="https://apps.apple.com/app/id1575128664" target="_blank" rel="noopener noreferrer" data-appstore-link data-i18n="footer.appStore">App Store</a>
-          <a href="./privacy/" data-i18n="footer.privacy">Privacy Policy</a>
-          <a href="./terms/" data-i18n="footer.terms">Terms of Service</a>
+          <a href="/privacy/" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="/terms/" data-i18n="footer.terms">Terms of Service</a>
           <a href="mailto:sashkn2@gmail.com" data-i18n="footer.contact">Contact</a>
-          <div data-lang-switcher></div>
+          <a href="/ru/" lang="ru" hreflang="ru">Русский</a>
         </nav>
       </div>
 
+      <nav class="footer-links guides" aria-label="Sticker guides" lang="en">
+        <a href="/photo-to-telegram-sticker/">Photo to Telegram sticker</a>
+        <a href="/video-sticker-maker/">Video sticker maker</a>
+        <a href="/how-to-make-telegram-stickers-on-iphone/">How to make Telegram stickers on iPhone</a>
+      </nav>
       <div class="footer-bottom">
         <span data-i18n="footer.copyright">© 2026 Aleksandr Martseniuk</span>
         <a href="mailto:sashkn2@gmail.com">sashkn2@gmail.com</a>
@@ -688,7 +704,7 @@
   <!-- Sticky Mobile Bottom CTA -->
   <div id="sticky-mobile-cta" class="sticky-mobile-cta" aria-label="Quick download bar">
     <div class="sticky-left">
-      <img src="./assets/icon-192.png" alt="" width="36" height="36" />
+      <img src="/assets/icon.webp" alt="" width="36" height="36" />
       <div>
         <div class="sticky-name">Stickerpunk</div>
         <div class="sticky-sub" data-i18n="sticky.sub">Free · Zero Ads</div>
@@ -704,9 +720,6 @@
     >Get App</a>
   </div>
 
-  <!-- i18n Dictionaries & Runtime -->
-  <script src="./i18n/en.js"></script>
-  <script src="./i18n/i18n.js"></script>
-  <script src="./app.js"></script>
+  <script src="/app.js" defer></script>
 </body>
 </html>
