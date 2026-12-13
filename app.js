@@ -1,6 +1,4 @@
 (function () {
-  const APP_STORE_URL = "https://apps.apple.com/app/id1575128664";
-
   // 1. Smart Navbar CTA: on desktop scrolls to QR dock, on mobile opens App Store directly
   const navCta = document.getElementById("nav-cta");
   if (navCta) {
@@ -72,9 +70,4 @@
     );
     observer.observe(heroTrigger);
   }
-
-  // Ensure direct links always point to canonical App Store URL
-  document.querySelectorAll("[data-appstore-link]").forEach((a) => {
-    a.setAttribute("href", APP_STORE_URL);
-  });
 })();

@@ -14,6 +14,7 @@ function translate(dictionary, key) {
 
 const html = source
   .replace('lang="en" dir="ltr"', 'lang="ru" dir="ltr"')
+  .replaceAll("ct=landing_en", "ct=landing_ru")
   .replace(/(<title>).*?(<\/title>)/, `$1${title}$2`)
   .replace(/"description": "[^"]+"/, `"description": ${JSON.stringify(description)}`)
   .replace(/"featureList": \[.*\]/, '"featureList": ["Удаление фона на устройстве", "Наборы из фото и видео", "Экспорт в Telegram", "Подбор по эмодзи"]')
