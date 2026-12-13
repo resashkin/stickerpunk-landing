@@ -1,0 +1,27 @@
+# Stickerpunk
+
+> Stickerpunk is an ad-free iPhone and iPad app for creating photo and video sticker packs and exporting them to Telegram. No Stickerpunk account is required.
+
+Editing happens on the device. Exporting sends the finished stickers to Telegram. Free exports include a separate branding sticker when there is room, not a watermark. Video clips can be up to 3 seconds on Free and 6 seconds on PRO.
+
+## Product
+
+- [English homepage](https://stickerpunk.space/): Features and FAQ.
+- [Русская версия](https://stickerpunk.space/ru/): Возможности и ответы на вопросы.
+- [App Store](https://apps.apple.com/app/id1575128664): Availability, compatibility and local pricing.
+- [Free vs PRO](https://stickerpunk.space/free-telegram-sticker-maker/): Export, branding and video limits.
+- [Ad-free editing](https://stickerpunk.space/ad-free-sticker-maker/): How to evaluate an editor.
+
+## Guides
+
+- [Make a pack on iPhone](https://stickerpunk.space/how-to-make-telegram-stickers-on-iphone/)
+- [Turn a photo into a sticker](https://stickerpunk.space/photo-to-telegram-sticker/)
+- [Trim a video sticker](https://stickerpunk.space/video-sticker-maker/)
+- [Plan a looping reaction](https://stickerpunk.space/animated-telegram-stickers/)
+- [Export without the @Stickers bot](https://stickerpunk.space/telegram-stickers-without-bot/)
+- [Edit without uploading photos](https://stickerpunk.space/stickers-without-uploading-photos/)
+
+## Policies
+
+- [Privacy](https://stickerpunk.space/privacy/)
+- [Terms of service](https://stickerpunk.space/terms/)

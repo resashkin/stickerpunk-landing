@@ -15,6 +15,8 @@ function translate(dictionary, key) {
 const html = source
   .replace('lang="en" dir="ltr"', 'lang="ru" dir="ltr"')
   .replace(/(<title>).*?(<\/title>)/, `$1${title}$2`)
+  .replace(/"description": "[^"]+"/, `"description": ${JSON.stringify(description)}`)
+  .replace(/"featureList": \[.*\]/, '"featureList": ["Удаление фона на устройстве", "Наборы из фото и видео", "Экспорт в Telegram", "Подбор по эмодзи"]')
   .replace(/((?:name|property)="(?:og:|twitter:)?description"\s+content=")[^"]+"/g, `$1${description}"`)
   .replace(/((?:name|property)="(?:og|twitter):title" content=")[^"]+"/g, `$1${title}"`)
   .replace(/((?:rel="canonical" href|property="og:url" content)="https:\/\/stickerpunk.space\/)"/g, '$1ru/"')

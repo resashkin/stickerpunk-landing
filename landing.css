@@ -1669,6 +1669,24 @@ section,
   margin-bottom: 12px;
 }
 
+.guide table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 1rem;
+  margin: 24px 0;
+}
+
+.guide th, .guide td {
+  padding: 10px 6px;
+  border-bottom: 1px solid var(--border-dark);
+  vertical-align: top;
+}
+
+.guide thead {
+  color: var(--yellow);
+}
+
 .guides {
   margin-top: 24px;
   font-size: 0.9rem;

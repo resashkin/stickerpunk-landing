@@ -1,0 +1,22 @@
+name: IndexNow
+on:
+  push:
+    branches: [master]
+    paths: ['**/index.html']
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Notify IndexNow once the changed pages are live
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: python3 .github/indexnow.py
