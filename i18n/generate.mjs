@@ -4,8 +4,8 @@ import { ru, labels } from "./ru.mjs";
 
 const root = new URL("../", import.meta.url);
 const source = readFileSync(new URL("index.html", root), "utf8");
-const title = "Стикеры для Telegram из фото и видео на iPhone | Stickerpunk";
-const description = "Создавайте стикеры для Telegram на iPhone и iPad. Удаляйте фон, добавляйте подписи и бесплатно отправляйте наборы в Telegram. Без рекламы и регистрации.";
+const title = "Стикеры для Telegram, WhatsApp и iMessage на iPhone | Stickerpunk";
+const description = "Создавайте фото- и 6-секундные видеостикеры для Telegram, WhatsApp и iMessage на iPhone и iPad. ИИ-вырезка фона на устройстве, белая обводка, без рекламы.";
 
 function translate(dictionary, key) {
   if (!Object.hasOwn(dictionary, key)) throw new Error(`Missing Russian translation: ${key}`);
@@ -17,7 +17,7 @@ const html = source
   .replaceAll("ct=landing_en", "ct=landing_ru")
   .replace(/(<title>).*?(<\/title>)/, `$1${title}$2`)
   .replace(/"description": "[^"]+"/, `"description": ${JSON.stringify(description)}`)
-  .replace(/"featureList": \[.*\]/, '"featureList": ["Удаление фона на устройстве", "Наборы из фото и видео", "Экспорт в Telegram", "Подбор по эмодзи"]')
+  .replace(/"featureList": \[.*\]/, '"featureList": ["ИИ-вырезка фона на устройстве", "6-секундные видеостикеры", "Экспорт в Telegram", "Экспорт в WhatsApp (WASticker)", "Нативная панель стикеров iMessage", "Подбор по эмодзи"]')
   .replace(/((?:name|property)="(?:og:|twitter:)?description"\s+content=")[^"]+"/g, `$1${description}"`)
   .replace(/((?:name|property)="(?:og|twitter):title" content=")[^"]+"/g, `$1${title}"`)
   .replace(/((?:rel="canonical" href|property="og:url" content)="https:\/\/stickerpunk.space\/)"/g, '$1ru/"')
