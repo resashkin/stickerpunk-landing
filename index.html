@@ -10,7 +10,7 @@
   <link rel="alternate" hreflang="x-default" href="https://stickerpunk.space/" />
   <meta
     name="description"
-    content="Turn photos and 6-second videos into custom sticker packs for Telegram, WhatsApp &amp; iMessage on iPhone and iPad. On-device AI cutout, crisp white outlines, zero ads."
+    content="Turn photos and 6-second videos into custom sticker packs for Telegram, WhatsApp &amp; iMessage on iPhone and iPad. On-device AI cutout, crisp white outlines, no sign-up."
   />
   <meta name="theme-color" content="#0B0B0D" />
   <meta name="apple-itunes-app" content="app-id=1575128664, affiliate-data=pt=127707212&amp;ct=landing_en&amp;mt=8" />
@@ -21,14 +21,14 @@
   <meta property="og:title" content="Stickerpunk 3.0 — Stickers for Telegram, WhatsApp &amp; iMessage" />
   <meta
     property="og:description"
-    content="Pick any photo or 6s video, cut it out locally with Apple Vision AI, and export straight to Telegram, WhatsApp &amp; iMessage in one tap. Zero ads. Zero cloud."
+    content="Pick any photo or 6s video, cut it out locally with Apple Vision AI, and export straight to Telegram, WhatsApp &amp; iMessage in one tap. No sign-up. Zero cloud."
   />
   <meta property="og:image" content="https://stickerpunk.space/assets/og-cover.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Stickerpunk 3.0 — Stickers for Telegram, WhatsApp &amp; iMessage" />
   <meta
     name="twitter:description"
-    content="Turn any photo or 6s video into custom sticker packs for Telegram, WhatsApp &amp; iMessage. Zero ads, zero cloud, 100% on-device."
+    content="Turn any photo or 6s video into custom sticker packs for Telegram, WhatsApp &amp; iMessage. No sign-up, zero cloud, 100% on-device."
   />
   <meta name="twitter:image" content="https://stickerpunk.space/assets/og-cover.png" />
 
@@ -45,16 +45,17 @@
     "url": "https://stickerpunk.space/",
     "image": "https://stickerpunk.space/assets/icon-192.png",
     "screenshot": "https://stickerpunk.space/assets/screen-studio.webp",
-    "description": "An ad-free sticker maker for Telegram, WhatsApp & iMessage on iPhone and iPad with on-device Apple Vision AI cutouts, captions and 6-second animated video packs.",
+    "description": "An on-device sticker maker for Telegram, WhatsApp & iMessage on iPhone and iPad with Apple Vision AI cutouts, captions and 6-second animated video packs.",
     "featureList": ["On-device Apple Vision AI cutout", "6-second animated video stickers", "1-tap Telegram export", "WhatsApp WASticker export", "Native iMessage Sticker App", "Emoji matching"],
     "isAccessibleForFree": true,
     "sameAs": [
       "https://apps.apple.com/app/id1575128664",
+      "https://play.google.com/store/apps/details?id=com.sashkyn.stickerpunk",
       "https://t.me/stickerpunk_app",
       "https://www.instagram.com/stickerpunk.app/"
     ],
     "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "iOS, iPadOS",
+    "operatingSystem": "iOS, iPadOS, Android",
     "downloadUrl": "https://apps.apple.com/app/id1575128664",
     "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}
   }
@@ -76,7 +77,7 @@
       </a>
 
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#no-ads" data-i18n="nav.noAds">No Ads</a>
+        <a href="#on-device" data-i18n="nav.noAds">On-Device</a>
         <a href="#how-it-works" data-i18n="nav.howItWorks">How It Works</a>
         <a href="#features" data-i18n="nav.features">Features</a>
         <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
@@ -160,21 +161,27 @@
               </div>
             </div>
 
-            <div class="android-card" aria-label="Android version coming soon">
+            <a
+              class="android-card"
+              href="https://play.google.com/store/apps/details?id=com.sashkyn.stickerpunk"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download Stickerpunk on Google Play"
+            >
               <div class="android-card-top">
                 <span class="android-icon" aria-hidden="true">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
                   </svg>
                 </span>
-                <span class="android-pill" data-i18n="hero.androidTag">Coming Soon</span>
+                <span class="android-pill" data-i18n="hero.androidTag">Android · Free</span>
               </div>
               <div class="android-title" data-i18n="hero.androidTitle">Google Play</div>
-              <div class="android-desc" data-i18n="hero.androidDesc">Android version is on the roadmap. iOS is live today.</div>
-            </div>
+              <div class="android-desc" data-i18n="hero.androidDesc">Get Stickerpunk on Android →</div>
+            </a>
           </div>
 
-          <!-- MOBILE STORE DOCK: Direct App Store CTA + Android Coming Soon -->
+          <!-- MOBILE STORE DOCK: Direct App Store + Google Play CTAs -->
           <div class="store-dock-mobile">
             <a
               class="btn btn-primary-mobile"
@@ -189,13 +196,18 @@
               <span data-i18n="hero.mobileCta">Download Free on App Store</span>
             </a>
             <div class="mobile-store-meta">
-              <span data-i18n="hero.mobileMeta">iOS 17.6+ · iPhone &amp; iPad · Zero Ads</span>
-              <span class="mobile-android-pill">
+              <span data-i18n="hero.mobileMeta">iOS 17.6+ · iPhone &amp; iPad · 100% On-Device</span>
+              <a
+                class="mobile-android-pill"
+                href="https://play.google.com/store/apps/details?id=com.sashkyn.stickerpunk"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
                 </svg>
-                <span data-i18n="hero.mobileAndroid">Android · Coming Soon</span>
-              </span>
+                <span data-i18n="hero.mobileAndroid">Get on Google Play →</span>
+              </a>
             </div>
           </div>
         </div>
@@ -292,31 +304,31 @@
          ==================================================================== -->
     <div class="punk-tape" aria-hidden="true">
       <div class="punk-tape-track">
-        <span data-i18n="marquee">★ TELEGRAM ★ WHATSAPP ★ iMESSAGE ★ 6S VIDEO STICKERS ★ ZERO ADS ★ ON-DEVICE APPLE VISION AI ★ ZERO CLOUD ★ PURE PUNK PRIVACY </span>
-        <span data-i18n="marquee">★ TELEGRAM ★ WHATSAPP ★ iMESSAGE ★ 6S VIDEO STICKERS ★ ZERO ADS ★ ON-DEVICE APPLE VISION AI ★ ZERO CLOUD ★ PURE PUNK PRIVACY </span>
+        <span data-i18n="marquee">★ TELEGRAM ★ WHATSAPP ★ iMESSAGE ★ 6S VIDEO STICKERS ★ NO SIGN-UP ★ ON-DEVICE APPLE VISION AI ★ ZERO CLOUD ★ PURE PUNK PRIVACY </span>
+        <span data-i18n="marquee">★ TELEGRAM ★ WHATSAPP ★ iMESSAGE ★ 6S VIDEO STICKERS ★ NO SIGN-UP ★ ON-DEVICE APPLE VISION AI ★ ZERO CLOUD ★ PURE PUNK PRIVACY </span>
       </div>
     </div>
 
     <!-- ====================================================================
-         MANIFESTO: NO ADS. NO CLOUD. NO SIGN-UP. (ELECTRIC YELLOW BLOCK)
+         MANIFESTO: NO CLOUD. NO SIGN-UP. NO BOTS. (ELECTRIC YELLOW BLOCK)
          ==================================================================== -->
-    <section id="no-ads" class="section bg-yellow">
+    <section id="on-device" class="section bg-yellow">
       <div class="wrap manifesto-grid">
         <div>
-          <span class="eyebrow eyebrow--dark" data-i18n="manifesto.eyebrow">Built by an indie dev, not an ad farm</span>
+          <span class="eyebrow eyebrow--dark" data-i18n="manifesto.eyebrow">Built by an indie dev — 100% on-device</span>
           <h2 class="section-title">
-            <span data-i18n="manifesto.titleLine1">NO ADS.</span><br />
-            <span class="hl-tape hl-tape--black" data-i18n="manifesto.titleHighlight">NO CLOUD.</span><br />
-            <span data-i18n="manifesto.titleLine3">NO SIGN-UP.</span>
+            <span data-i18n="manifesto.titleLine1">NO CLOUD.</span><br />
+            <span class="hl-tape hl-tape--black" data-i18n="manifesto.titleHighlight">NO SIGN-UP.</span><br />
+            <span data-i18n="manifesto.titleLine3">NO BOTS.</span>
           </h2>
           <p class="section-sub" data-i18n="manifesto.subtitle">
-            Tired of sticker apps spamming full-screen ads, mandatory accounts, and cloud uploads? Stickerpunk keeps the screen clean and lets you just make stickers.
+            Tired of sticker apps forcing accounts, cloud uploads, and clunky bot workflows? Stickerpunk runs locally on your iPhone and lets you just make stickers.
           </p>
 
           <div class="manifesto-pills">
-            <span class="punk-pill punk-pill--white punk-pill--rot-l">🚫 <span data-i18n="manifesto.pillNoAds">ZERO ADS</span></span>
+            <span class="punk-pill punk-pill--white punk-pill--rot-l">🔒 <span data-i18n="manifesto.pillNoAds">NO CLOUD</span></span>
             <span class="punk-pill punk-pill--black punk-pill--rot-r">✕ <span data-i18n="manifesto.pillNoSignup">NO SIGN-UP</span></span>
-            <span class="punk-pill punk-pill--white punk-pill--rot-r">✓ <span data-i18n="manifesto.pillClean">CLEAN UI</span></span>
+            <span class="punk-pill punk-pill--white punk-pill--rot-r">✓ <span data-i18n="manifesto.pillClean">NO @STICKERS BOT</span></span>
             <span class="punk-pill punk-pill--black punk-pill--rot-l">⚡ <span data-i18n="manifesto.pillOnDevice">100% ON-DEVICE</span></span>
           </div>
         </div>
@@ -326,7 +338,7 @@
             <div class="compare-head" data-i18n="manifesto.compareOtherTitle">Typical Sticker Apps</div>
             <ul class="compare-list">
               <li><span class="compare-mark compare-mark--bad">✕</span><span data-i18n="manifesto.compareOther1">Forced sign-up walls and accounts before you start</span></li>
-              <li><span class="compare-mark compare-mark--bad">✕</span><span data-i18n="manifesto.compareOther2">Full-screen ad pop-ups between every tap</span></li>
+              <li><span class="compare-mark compare-mark--bad">✕</span><span data-i18n="manifesto.compareOther2">Watermarks stamped directly on your stickers</span></li>
               <li><span class="compare-mark compare-mark--bad">✕</span><span data-i18n="manifesto.compareOther3">Upload your private photos to cloud servers</span></li>
               <li><span class="compare-mark compare-mark--bad">✕</span><span data-i18n="manifesto.compareOther4">Clunky copy-paste steps with @Stickers bot</span></li>
             </ul>
@@ -336,7 +348,7 @@
             <div class="compare-head">🤘 <span data-i18n="manifesto.comparePunkTitle">Stickerpunk</span></div>
             <ul class="compare-list">
               <li><span class="compare-mark compare-mark--good">✓</span><span data-i18n="manifesto.comparePunk1">Open and create right away — no account or sign-up required</span></li>
-              <li><span class="compare-mark compare-mark--good">✓</span><span data-i18n="manifesto.comparePunk2">Zero ads, zero pop-up banners, zero clutter</span></li>
+              <li><span class="compare-mark compare-mark--good">✓</span><span data-i18n="manifesto.comparePunk2">Zero watermarks on your artwork (PRO also removes all ads)</span></li>
               <li><span class="compare-mark compare-mark--good">✓</span><span data-i18n="manifesto.comparePunk3">100% on-device Apple Vision AI — photos never leave your phone</span></li>
               <li><span class="compare-mark compare-mark--good">✓</span><span data-i18n="manifesto.comparePunk4">1-tap export to Telegram, WhatsApp (WASticker) &amp; native iMessage</span></li>
             </ul>
@@ -631,11 +643,11 @@
 
           <details class="faq-item">
             <summary>
-              <span data-i18n="faq.q3">Are there any ads? How does PRO work?</span>
+              <span data-i18n="faq.q3">How does Free vs PRO work?</span>
               <span class="faq-plus" aria-hidden="true">+</span>
             </summary>
             <div class="faq-answer" data-i18n="faq.a3">
-              Zero ads. You can try the full photo &amp; AI studio and export a 1-sticker photo pack for free. Stickerpunk PRO unlocks unlimited multi-sticker packs across Telegram, WhatsApp &amp; iMessage, 6-second animated video sticker exports, and turning off the “Made with Stickerpunk” sticker — with a 3-day free trial on PRO Yearly.
+              You can try the full photo &amp; AI studio and export stickers for free (the free version may show ads). Stickerpunk PRO removes all ads and unlocks unlimited multi-sticker packs across Telegram, WhatsApp &amp; iMessage, 6-second animated video sticker exports, and turning off the “Made with Stickerpunk” sticker.
             </div>
           </details>
 
@@ -655,7 +667,7 @@
               <span class="faq-plus" aria-hidden="true">+</span>
             </summary>
             <div class="faq-answer" data-i18n="faq.a5">
-              Android is coming soon! Right now Stickerpunk is available on iPhone and iPad running iOS 17.6 or later.
+              Yes! Stickerpunk is available on iPhone and iPad (iOS 17.6+) and on Android via Google Play for Telegram and WhatsApp sticker packs.
             </div>
           </details>
           <details class="faq-item">
@@ -689,7 +701,7 @@
             <span data-i18n="finalCta.titleLine3">INTO STICKERS.</span>
           </h2>
           <p class="section-sub" data-i18n="finalCta.subtitle">
-            Zero ads. Zero cloud. Pick a photo or 6s video and drop your custom pack straight into Telegram, WhatsApp &amp; iMessage.
+            No sign-up. Zero cloud. Pick a photo or 6s video and drop your custom pack straight into Telegram, WhatsApp &amp; iMessage.
           </p>
 
           <!-- Mobile Final CTA -->
@@ -707,17 +719,22 @@
               <span data-i18n="hero.mobileCta">Download Free on App Store</span>
             </a>
             <div class="mobile-store-meta" style="color:rgba(11,11,13,0.72)">
-              <span class="mobile-android-pill mobile-android-pill--on-yellow">
+              <a
+                class="mobile-android-pill mobile-android-pill--on-yellow"
+                href="https://play.google.com/store/apps/details?id=com.sashkyn.stickerpunk"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
                 </svg>
-                <span data-i18n="hero.mobileAndroid">Android · Coming Soon</span>
-              </span>
+                <span data-i18n="hero.mobileAndroid">Get on Google Play →</span>
+              </a>
             </div>
           </div>
         </div>
 
-        <!-- Desktop Final QR + Android Coming Soon -->
+        <!-- Desktop Final QR + Google Play CTA -->
         <div class="final-cta-right">
           <div class="qr-card qr-card--on-yellow">
             <a
@@ -745,18 +762,24 @@
             </div>
           </div>
 
-          <div class="android-card android-card--on-yellow">
+          <a
+            class="android-card android-card--on-yellow"
+            href="https://play.google.com/store/apps/details?id=com.sashkyn.stickerpunk"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Download Stickerpunk on Google Play"
+          >
             <div class="android-card-top">
               <span class="android-icon" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
                 </svg>
               </span>
-              <span class="android-pill" data-i18n="hero.androidTag">Coming Soon</span>
+              <span class="android-pill" data-i18n="hero.androidTag">Android · Free</span>
             </div>
             <div class="android-title" data-i18n="hero.androidTitle">Google Play</div>
-            <div class="android-desc" data-i18n="hero.androidDesc">Android version is on the roadmap. iOS is live today.</div>
-          </div>
+            <div class="android-desc" data-i18n="hero.androidDesc">Get Stickerpunk on Android →</div>
+          </a>
         </div>
       </div>
     </section>
@@ -791,7 +814,6 @@
         <a href="/photo-to-telegram-sticker/">Photo to Telegram sticker</a>
         <a href="/video-sticker-maker/">Video sticker maker</a>
         <a href="/how-to-make-telegram-stickers-on-iphone/">How to make Telegram stickers on iPhone</a>
-        <a href="/ad-free-sticker-maker/" data-i18n="guides.ads">Choosing an ad-free sticker maker</a>
         <a href="/telegram-stickers-without-bot/" data-i18n="guides.bot">Export without a bot</a>
         <a href="/free-telegram-sticker-maker/" data-i18n="guides.free">Free vs PRO</a>
         <a href="/animated-telegram-stickers/" data-i18n="guides.animated">Animated sticker ideas</a>
@@ -810,7 +832,7 @@
       <img src="/assets/icon.webp" alt="" width="36" height="36" />
       <div>
         <div class="sticky-name">Stickerpunk</div>
-        <div class="sticky-sub" data-i18n="sticky.sub">Free · Zero Ads</div>
+        <div class="sticky-sub" data-i18n="sticky.sub">Free · 100% On-Device</div>
       </div>
     </div>
     <a

@@ -1,18 +1,18 @@
 # Stickerpunk
 
-> Stickerpunk 3.0 is an ad-free iPhone and iPad app for creating custom photo and 6-second animated video sticker packs and exporting them in 1 tap to Telegram, WhatsApp (WASticker), and native iMessage. No account is required.
+> Stickerpunk 3.0 is an on-device iPhone and iPad app for creating custom photo and 6-second animated video sticker packs and exporting them in 1 tap to Telegram, WhatsApp (WASticker), and native iMessage. No account is required.
 
-All editing — including Apple Vision AI background removal, crisp white outlines, drawing, captions, and frame-by-frame video cutouts — happens 100% locally on the device. Free users get full editor access and 1-sticker photo exports (with a separate “Made with Stickerpunk” branding sticker, never a watermark on your art). Stickerpunk PRO unlocks unlimited full packs across Telegram, WhatsApp & iMessage, 6-second animated video sticker exports, and turning off the branding sticker (includes a 3-day free trial on PRO Yearly).
+All editing — including Apple Vision AI background removal, crisp white outlines, drawing, captions, and frame-by-frame video cutouts — happens 100% locally on the device. Free users get full editor access and free exports (the free version may include ads and a separate “Made with Stickerpunk” branding sticker, never a watermark on your art). Stickerpunk PRO removes all ads and unlocks unlimited full packs across Telegram, WhatsApp & iMessage, 6-second animated video sticker exports, and turning off the branding sticker.
 
 ## Product
 
 - [English homepage](https://stickerpunk.space/): Features, live demos and FAQ.
 - [Русская версия](https://stickerpunk.space/ru/): Возможности и ответы на вопросы.
-- [App Store](https://apps.apple.com/app/id1575128664): Availability, compatibility and local pricing.
+- [App Store](https://apps.apple.com/app/id1575128664): iOS availability, compatibility and local pricing.
+- [Google Play](https://play.google.com/store/apps/details?id=com.sashkyn.stickerpunk): Android app for Telegram and WhatsApp sticker packs.
 - [Telegram Channel](https://t.me/stickerpunk_app): Updates, sticker packs and tips.
 - [Instagram](https://www.instagram.com/stickerpunk.app/): Reels, demos and sticker art.
-- [Free vs PRO](https://stickerpunk.space/free-telegram-sticker-maker/): Export, branding and video limits.
-- [Ad-free editing](https://stickerpunk.space/ad-free-sticker-maker/): How to evaluate an editor.
+- [Free vs PRO](https://stickerpunk.space/free-telegram-sticker-maker/): Export, ads, branding and video limits.
 
 ## Guides
 

@@ -488,7 +488,7 @@ code {
   text-decoration: underline;
 }
 
-/* Android Coming Soon Card (Desktop) */
+/* Google Play Card (Desktop) */
 .android-card {
   display: flex;
   flex-direction: column;
@@ -496,17 +496,33 @@ code {
   gap: 7px;
   padding: 15px 16px;
   min-width: 174px;
-  max-width: 198px;
+  max-width: 210px;
   border-radius: 22px;
-  background: rgba(255, 255, 255, 0.035);
-  border: 2px dashed rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.06);
+  border: 2px solid rgba(255, 255, 255, 0.28);
   color: var(--white);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+}
+
+.android-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--yellow);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 4px 4px 0 var(--yellow);
 }
 
 .android-card--on-yellow {
   background: rgba(11, 11, 13, 0.08);
-  border-color: rgba(11, 11, 13, 0.45);
+  border-color: var(--ink);
   color: var(--ink);
+}
+
+.android-card--on-yellow:hover {
+  background: rgba(11, 11, 13, 0.14);
+  border-color: var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
 }
 
 .android-card-top {
@@ -586,19 +602,20 @@ code {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 5px 11px;
+  padding: 6px 13px;
   border-radius: 999px;
-  border: 1.5px dashed rgba(255, 255, 255, 0.3);
-  background: rgba(255, 255, 255, 0.05);
-  color: rgba(255, 255, 255, 0.85);
+  border: 1.5px solid rgba(255, 214, 0, 0.55);
+  background: rgba(255, 214, 0, 0.14);
+  color: var(--yellow);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   font-weight: 700;
+  text-decoration: none;
 }
 
 .mobile-android-pill--on-yellow {
-  border-color: rgba(11, 11, 13, 0.45);
-  background: rgba(11, 11, 13, 0.09);
+  border-color: var(--ink);
+  background: rgba(11, 11, 13, 0.12);
   color: var(--ink);
 }
 
@@ -950,7 +967,7 @@ code {
 }
 
 /* ==========================================================================
-   Manifesto Section ("NO ADS. NO CLOUD. NO SIGN-UP.")
+   Manifesto Section ("NO CLOUD. NO SIGN-UP. NO BOTS.")
    ========================================================================== */
 main,
 section,

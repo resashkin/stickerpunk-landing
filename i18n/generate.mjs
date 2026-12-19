@@ -5,7 +5,7 @@ import { ru, labels } from "./ru.mjs";
 const root = new URL("../", import.meta.url);
 const source = readFileSync(new URL("index.html", root), "utf8");
 const title = "Стикеры для Telegram, WhatsApp и iMessage на iPhone | Stickerpunk";
-const description = "Создавайте фото- и 6-секундные видеостикеры для Telegram, WhatsApp и iMessage на iPhone и iPad. ИИ-вырезка фона на устройстве, белая обводка, без рекламы.";
+const description = "Создавайте фото- и 6-секундные видеостикеры для Telegram, WhatsApp и iMessage на iPhone и iPad. ИИ-вырезка фона на устройстве, белая обводка, без регистрации.";
 
 function translate(dictionary, key) {
   if (!Object.hasOwn(dictionary, key)) throw new Error(`Missing Russian translation: ${key}`);
