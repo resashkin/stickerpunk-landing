@@ -11,7 +11,11 @@
     perplexity: ["perplexity.ai"],
     claude: ["claude.ai"],
     reddit: ["reddit.com", "redd.it"],
-    producthunt: ["producthunt.com"]
+    producthunt: ["producthunt.com"],
+    instagram: ["instagram.com", "l.instagram.com"],
+    telegram: ["t.me", "telegram.org", "web.telegram.org"],
+    youtube: ["youtube.com", "youtu.be", "m.youtube.com"],
+    tiktok: ["tiktok.com", "vm.tiktok.com", "vt.tiktok.com"]
   };
 
   function source() {
