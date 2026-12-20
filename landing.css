@@ -2105,3 +2105,53 @@ section,
   border-color: var(--yellow);
   color: var(--yellow);
 }
+
+/* Pricing: three plans side by side; prices must match the Paddle catalog */
+.pricing-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+.pricing-price {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.pricing-save {
+  background: var(--yellow);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-size: 0.72rem;
+}
+
+.pricing-note {
+  margin: 18px 0 0;
+  font-size: 0.84rem;
+  opacity: 0.75;
+}
+
+.pricing-note a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+@media (max-width: 899px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pricing-wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.pricing-box.compare-box--other .compare-head {
+  color: var(--ink);
+}
