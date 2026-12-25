@@ -5,7 +5,8 @@
   const appStoreUrl = `https://apps.apple.com/app/apple-store/id1575128664?pt=127707212&ct=${encodeURIComponent(campaign)}&mt=8`;
   const playReferrer = encodeURIComponent(`utm_source=${source}&utm_medium=social&utm_campaign=${campaign}`);
   const playStoreUrl = `https://play.google.com/store/apps/details?id=com.sashkyn.stickerpunk&referrer=${playReferrer}`;
-  const webUrl = `https://stickerpunk.space/?utm_source=${encodeURIComponent(source)}&utm_medium=social&utm_campaign=${encodeURIComponent(campaign)}`;
+  const webPath = meta.webPath || "/";
+  const webUrl = `https://stickerpunk.space${webPath}?utm_source=${encodeURIComponent(source)}&utm_medium=social&utm_campaign=${encodeURIComponent(campaign)}`;
 
   const iosBtn = document.getElementById("btn-ios");
   const androidBtn = document.getElementById("btn-android");

@@ -15,7 +15,8 @@
     instagram: ["instagram.com", "l.instagram.com"],
     telegram: ["t.me", "telegram.org", "web.telegram.org"],
     youtube: ["youtube.com", "youtu.be", "m.youtube.com"],
-    tiktok: ["tiktok.com", "vm.tiktok.com", "vt.tiktok.com"]
+    tiktok: ["tiktok.com", "vm.tiktok.com", "vt.tiktok.com"],
+    threads: ["threads.net", "threads.com", "l.threads.net"]
   };
 
   function source() {
